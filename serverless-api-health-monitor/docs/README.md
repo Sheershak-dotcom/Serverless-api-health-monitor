@@ -1,0 +1,1 @@
+Place your architecture diagram and presentation PDF in this folder after reviewing them for sensitive information.

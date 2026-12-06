@@ -1,0 +1,1 @@
+Place reviewed, sanitized AWS Console and Postman screenshots in this folder. Remove credentials, tokens, and sensitive account details before publishing.
